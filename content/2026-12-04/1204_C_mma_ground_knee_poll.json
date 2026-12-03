@@ -1,0 +1,94 @@
+{
+  "date": "2026.12.04",
+  "weekday": "FRI",
+  "style": "bold",
+  "sport_key": "mma",
+  "sport_en": "MMA",
+  "tag": "종합격투기",
+  "post_type": "poll",
+  "content_kind": "news",
+  "topic_kind": "규정 변경 논의(그라운드 니킥 허용) · 주제 유형 4",
+  "cover_formula": "C6 대결 질문(결과 숨김)",
+  "follow_up": false,
+  "poll_question_type": "찬반(허용/금지)",
+  "event_date": "12/1(현지) 캘리포니아주 체육위원회(CSAC) 이해관계자 회의, 이달 중순 표결 예정(MHN스포츠 1곳)",
+  "publish_at": "manual (권장 2026-12-04 17:30)",
+  "image": {
+    "tool": "Unsplash 실사 사진",
+    "unsplash_id": "NIZS__PjZyM",
+    "link": "https://unsplash.com/photos/NIZS__PjZyM",
+    "author": "Daniil Zanevskiy",
+    "license": "Unsplash License (사진 페이지 제목 'Unsplash의 무료 사진', Unsplash+ 아님, 12/4 확인)",
+    "status": "표지 적용. 글러브 낀 두 파이터 자료 사진(유명 선수 아님)"
+  },
+  "photo": {
+    "src": "C:/Users/kmins/Desktop/AI workfile/스포츠데스크/cardnews_photos/2026-12-04/mma_unsplash_NIZS__PjZyM.jpg",
+    "mode": "full",
+    "credit": "사진: D. Zanevskiy / Unsplash (자료 사진)",
+    "focus": "45% 40%"
+  },
+  "evidence": [
+    {"fact": "스콧 코커의 신생 단체 키(Ki) MMA가 캘리포니아주 체육위원회(CSAC)에 그라운드 상대 머리 니킥 허용 요청", "sources": ["MHN스포츠", "헤럴드경제(10/22)", "Yardbarker", "BoxingNews"]},
+    {"fact": "사커킥·스톰프는 계속 금지하는 조건", "sources": ["MHN스포츠", "MMASucka/Yardbarker"]},
+    {"fact": "현행 북미 통합 규정에서는 그라운드 상대 머리 니킥은 반칙", "sources": ["MHN스포츠", "Yardbarker"]},
+    {"fact": "2000년대 일본 프라이드에서는 허용, 라이진은 지금도 허용", "sources": ["MHN스포츠", "헤럴드경제(10/22)"]},
+    {"fact": "키 MMA는 9월 출범, 케이지 대신 링, 32명 페더급 그랑프리", "sources": ["MHN스포츠", "Cageside Press"]},
+    {"fact": "UFC 규제 담당 부사장 '이의 없고 지지한다' 발언, 이달 중순 정례회의 표결 예정", "sources": ["MHN스포츠(셔독 인용) (1곳 확인)"]}
+  ],
+  "poll_options": ["허용해도 된다", "계속 금지해야"],
+  "slides": [
+    {
+      "type": "cover",
+      "keyword": "그라운드 니킥",
+      "kw_size": 140,
+      "vote_chip": "투표 진행중",
+      "hook": "쓰러진 상대에\n니킥 허용?",
+      "sub": "美 격투계가 꺼낸 [규정 변경]\n당신의 판단은? [설문에서 투표]",
+      "badge_v": "?",
+      "badge_l": "옛 프라이드\n부활할까"
+    },
+    {
+      "type": "text",
+      "label": "무슨 일이 있었나",
+      "heading": "왜 지금\n논란인가",
+      "bullets": [
+        "스콧 코커가 9월 세운 신생 단체 키(Ki) MMA가 미국 캘리포니아주 체육위원회에 규정 변경을 요청했다.",
+        "바닥에 쓰러진 상대의 머리를 무릎으로 치는 '그라운드 니킥'을 허용해 달라는 것이다. 지금 북미 통합 규정에서는 반칙이다.",
+        "발로 차는 사커킥과 밟는 스톰프는 계속 금지하는 조건이다."
+      ],
+      "source": "MHN스포츠, 헤럴드경제, Yardbarker"
+    },
+    {
+      "type": "why",
+      "label": "어디서 쓰던 기술인가",
+      "statement": "옛 [프라이드]에선\n허용됐던 기술",
+      "body": "2000년대 일본 단체 프라이드에서는 그라운드 니킥이 허용됐다. 일본 라이진은 지금도 쓴다. 보도에 따르면 회의에서 UFC 측도 이의가 없다는 뜻을 밝혔고, 체육위원회는 이달 중순 표결할 예정이다.",
+      "source": "MHN스포츠, 헤럴드경제"
+    },
+    {
+      "type": "compare",
+      "label": "양쪽 주장",
+      "heading": "실전이냐\n안전이냐",
+      "teams": ["허용 쪽 근거", "금지 쪽 근거"],
+      "rows": [
+        {"l": "실제 싸움에\n더 가깝다", "m": "경기", "r": "쓰러진 상대는\n막기 어렵다"},
+        {"l": "일본 단체는\n이미 쓰고 있다", "m": "선례", "r": "북미 규정이\n지켜 온 선"},
+        {"l": "사커킥·스톰프는\n그대로 금지", "m": "안전", "r": "머리 부상 위험은\n커진다"}
+      ],
+      "source": "MHN스포츠, 헤럴드경제"
+    },
+    {
+      "type": "vote",
+      "label": "당신의 선택은?",
+      "question": "쓰러진 상대 머리 니킥,\n허용? 금지?",
+      "options": [
+        {"key": "A", "text": "허용해도 된다", "desc": "실전에 더 가깝다\n일본 단체는 이미 허용"},
+        {"key": "B", "text": "계속 금지해야", "desc": "머리 부상 위험\n쓰러진 상대 보호"}
+      ],
+      "sub": "그렇게 생각한 이유를 댓글로 남겨주세요",
+      "source": "MHN스포츠, 헤럴드경제"
+    }
+  ],
+  "alt_text": "글러브를 낀 두 격투기 선수가 발차기를 주고받는 사진 위에 노란 글씨 '그라운드 니킥', 흰 글씨 '쓰러진 상대에 니킥 허용?' 제목",
+  "caption": "🗳 쓰러진 상대 머리에 니킥, 허용해야 하나?\n\n스콧 코커의 신생 단체 키(Ki) MMA가 미국 캘리포니아주 체육위원회에 '그라운드 니킥'을 허용해 달라고 요청했다. 바닥에 쓰러진 상대의 머리를 무릎으로 치는 기술로, 지금 북미 통합 규정에서는 반칙이다. 발로 차는 사커킥과 밟는 스톰프는 계속 금지하는 조건이다.\n\n2000년대 일본 프라이드에서는 허용됐고 라이진은 지금도 쓴다. 보도에 따르면 회의에서 UFC 측도 이의가 없다고 했고, 체육위원회는 이달 중순 표결할 예정이다.\n\n아래 설문에 투표하고, 그렇게 생각한 이유를 댓글로 남겨주세요 👇\n\n출처: MHN스포츠, 헤럴드경제, Yardbarker\n표지 사진: Daniil Zanevskiy / Unsplash (자료 사진)\n\n#종합격투기 #MMA #UFC #격투기 #니킥"
+}
