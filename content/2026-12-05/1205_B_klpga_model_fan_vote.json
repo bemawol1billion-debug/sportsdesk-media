@@ -1,0 +1,93 @@
+{
+  "date": "2026.12.05",
+  "weekday": "SAT",
+  "style": "bold",
+  "sport_key": "golf",
+  "sport_en": "SPORTS INFO",
+  "tag": "여자골프",
+  "post_type": "normal",
+  "content_kind": "info",
+  "topic_kind": "생활정보(팬 참여 이벤트) · 주제 유형 5",
+  "cover_formula": "C10 참여 권유(질문형, 결과 숨김)",
+  "follow_up": false,
+  "event_date": "KLPGA 2027 제19대 홍보모델 온라인 팬 투표 12/2 14시~12/8 14시",
+  "publish_at": "2026-12-05 21:00 예약(안)",
+  "image": {
+    "tool": "Unsplash 실사 사진",
+    "unsplash_id": "ia5VNKpapys",
+    "link": "https://unsplash.com/photos/ia5VNKpapys",
+    "author": "Benny Hassum",
+    "license": "Unsplash License (사진 페이지 제목 'Unsplash의 무료 사진', Unsplash+ 아님, 12/5 확인)",
+    "status": "표지 적용. 스윙하는 여성 골퍼 자료 사진(KLPGA 선수 아님)"
+  },
+  "photo": {
+    "src": "C:/Users/kmins/Desktop/AI workfile/스포츠데스크/cardnews_photos/2026-12-05/golf_unsplash_ia5VNKpapys.jpg",
+    "mode": "full",
+    "credit": "사진: B. Hassum / Unsplash (자료 사진)",
+    "focus": "center 30%"
+  },
+  "evidence": [
+    {"fact": "KLPGA 2027년 제19대 홍보모델 온라인 팬 투표 12/2 시작, 8일 마감", "sources": ["연합뉴스", "와이드스포츠", "국민일보", "KLPGA 공식 뉴스"]},
+    {"fact": "마감 시각 12/8 오후 2시", "sources": ["KLPGA 공식 뉴스", "청년투데이(12/2~8)"]},
+    {"fact": "최종 홍보모델 12명", "sources": ["청년투데이", "KLPGA 공식 뉴스"]},
+    {"fact": "2026 상금왕 김민솔 자동 선정", "sources": ["와이드스포츠", "뉴스핌", "머니투데이", "골프경제신문"]},
+    {"fact": "이번부터 외국인 선수 1명도 선발", "sources": ["머니투데이", "KLPGA 공식 뉴스"]},
+    {"fact": "후보: 2027 정규투어 시드권자·시드순위 30위 이내", "sources": ["KLPGA 공식 뉴스 (1곳 확인)"]},
+    {"fact": "KLPGA 홈페이지·앱 로그인 뒤 1인 1회, 최대 5명", "sources": ["KLPGA 공식 뉴스 (1곳 확인)"]},
+    {"fact": "투표로 20명 추린 뒤 성적·기록·투표 결과 점수와 심사로 12명", "sources": ["KLPGA 공식 뉴스 (1곳 확인)"]},
+    {"fact": "투표 인증 이벤트 추첨 50명 2027 KLPGA 캘린더", "sources": ["KLPGA 공식 뉴스 (1곳 확인)"]}
+  ],
+  "slides": [
+    {
+      "type": "cover",
+      "keyword": "KLPGA 홍보모델",
+      "kw_size": 120,
+      "hook": "투어의 얼굴,\n내가 뽑는다?",
+      "sub": "올해도 열린 [팬 투표]\n마감은 [언제까지]?",
+      "badge_v": "?",
+      "badge_l": "투표 없이 뽑힌\n선수는 누구"
+    },
+    {
+      "type": "text",
+      "label": "무슨 일이 있나",
+      "heading": "팬이 고르는\n2027 얼굴",
+      "bullets": [
+        "KLPGA가 2027년 제19대 홍보모델을 뽑는 온라인 팬 투표를 2일 시작했다. 8일(화) 오후 2시에 마감한다.",
+        "후보는 2027 정규투어 시드권자와 시드순위 30위 안 선수들이다.",
+        "최종 홍보모델은 12명이다."
+      ],
+      "source": "연합뉴스, 와이드스포츠, KLPGA"
+    },
+    {
+      "type": "stats",
+      "label": "투표 방법",
+      "heading": "어떻게\n뽑나",
+      "stats": [
+        {"v": "8일", "l": "마감\n(오후 2시)", "size": 104},
+        {"v": "5명", "l": "1인 1회\n최대 선택", "size": 104},
+        {"v": "20명", "l": "투표로\n먼저 추림", "size": 104},
+        {"v": "12명", "l": "최종\n홍보모델", "size": 104}
+      ],
+      "source": "KLPGA, 청년투데이"
+    },
+    {
+      "type": "why",
+      "label": "이미 정해진 자리",
+      "statement": "상금왕 [김민솔]은\n자동 선정",
+      "body": "올해 상금왕 김민솔은 투표 없이 들어간다. 이번부터는 외국인 선수도 1명 뽑는다. 나머지는 투표로 추린 20명을 두고 올 시즌 성적, 역대 기록, 투표 결과를 함께 따져 정한다.",
+      "source": "와이드스포츠, 뉴스핌, 머니투데이"
+    },
+    {
+      "type": "closing",
+      "summary": "KLPGA 홍보모델 팬 투표\n12월 8일 오후 2시 마감",
+      "points": [
+        "KLPGA 홈페이지·앱에서 로그인하고 최대 5명.",
+        "투표 인증 이벤트 추첨 50명에게 2027 캘린더."
+      ],
+      "cta": "골프 좋아하는 친구를\n태그해 주세요",
+      "source": "KLPGA"
+    }
+  ],
+  "alt_text": "파란 하늘 아래 드라이버를 휘두르는 여성 골퍼 사진 위에 노란 글씨 'KLPGA 홍보모델', 흰 글씨 '투어의 얼굴, 내가 뽑는다?' 제목",
+  "caption": "KLPGA 투어의 얼굴, 내가 뽑는다? ⛳\n\nKLPGA가 2027년 제19대 홍보모델을 뽑는 온라인 팬 투표를 하고 있다. 8일(화) 오후 2시 마감이니 이제 사흘 남았다. KLPGA 홈페이지나 앱에 로그인하면 한 번, 최대 5명까지 고를 수 있다. 후보는 2027 정규투어 시드권자와 시드순위 30위 안 선수들이다.\n\n최종 홍보모델은 12명이다. 올해 상금왕 김민솔은 투표 없이 자동으로 들어가고, 이번부터 외국인 선수도 1명 뽑는다. 투표로 추린 20명을 두고 성적과 기록, 투표 결과를 함께 따져 정한다. 투표 인증 이벤트 당첨자 50명에게는 2027 캘린더를 준다.\n\n골프 좋아하는 친구를 태그해 주세요\n\n출처: KLPGA, 연합뉴스, 와이드스포츠, 머니투데이, 뉴스핌\n표지 사진: Benny Hassum / Unsplash (자료 사진)\n\n#KLPGA #여자골프 #홍보모델 #김민솔 #골프"
+}
