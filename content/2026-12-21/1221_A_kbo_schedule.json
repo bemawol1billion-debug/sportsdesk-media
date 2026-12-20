@@ -1,0 +1,144 @@
+{
+  "date": "2026.12.21",
+  "weekday": "MON",
+  "style": "bold",
+  "sport_key": "default",
+  "follow_up": false,
+  "sport_en": "SPORTS INFO",
+  "tag": "KBO 개막",
+  "post_type": "normal",
+  "content_kind": "info",
+  "topic_kind": "생활정보(시즌 일정 발표) · 주제 유형 3",
+  "cover_formula": "C1 숫자 충격(질문형, 결과 숨김)",
+  "event_date": "KBO 2027 정규시즌 일정 12/18 발표, 3/20 개막",
+  "publish_at": "제안 슬롯(승인 후)",
+  "image": {
+    "tool": "Unsplash 실사 사진",
+    "unsplash_id": "_7M5VfvqmAE",
+    "link": "https://unsplash.com/photos/_7M5VfvqmAE",
+    "author": "Alejandro Gutierrez",
+    "license": "Unsplash License (Unsplash+ 아님, 12/21 확인)",
+    "status": "빈 좌석 야구장 자료 사진(KBO 구장 아님)"
+  },
+  "photo": {
+    "src": "C:/Users/kmins/Desktop/AI workfile/스포츠데스크/cardnews_photos/2026-12-21/baseball_unsplash__7M5VfvqmAE.jpg",
+    "mode": "full",
+    "credit": "사진: Alejandro Gutierrez / Unsplash (자료 사진)",
+    "focus": "center 50%"
+  },
+  "evidence": [
+    {
+      "fact": "KBO 12/18 2027 일정 발표: 팀당 144경기, 총 720경기, 개막 3월 20일(예년보다 이름, 프리미어12·기후 고려), 개막전 상위 5개 팀 홈 2연전(대구 NC-삼성, 수원 두산-KT, 광주 키움-KIA, 잠실 한화-LG, 문학 롯데-SSG), 어린이날 매치업, 올스타전 7/3, 휴식기 7/2~7, 후반기 7/8, 8/29까지 135경기 우선 편성",
+      "sources": [
+        "매일경제(12/18)",
+        "한겨레(12/18)",
+        "동아일보(12/18)",
+        "스포티비뉴스(12/18)"
+      ]
+    },
+    {
+      "fact": "2026시즌 개막은 3월 28일(그래서 2027은 8일 빠름)",
+      "sources": [
+        "코리아타임스",
+        "데일리안"
+      ]
+    }
+  ],
+  "slides": [
+    {
+      "type": "cover",
+      "keyword": "프로야구",
+      "kw_size": 150,
+      "hook": "내년 프로야구,\n언제 시작할까?",
+      "sub": "2027 일정표가 나왔다\n[개막전] 5경기는 어디서",
+      "badge_v": "?",
+      "badge_l": "개막일은\n언제?"
+    },
+    {
+      "type": "text",
+      "label": "무슨 일인가",
+      "heading": "2027 일정이\n공개됐다",
+      "bullets": [
+        "KBO가 12월 18일 2027시즌 경기 일정을 발표했다.",
+        "팀당 144경기씩 총 720경기를 치르고, 개막은 3월 20일이다.",
+        "올해 개막일(3월 28일)보다 8일 빠르다."
+      ],
+      "source": "매일경제, 한겨레, 동아일보"
+    },
+    {
+      "type": "compare",
+      "label": "개막전 5경기",
+      "heading": "3월 20일\n어디서 열리나",
+      "teams": [
+        "홈",
+        "원정"
+      ],
+      "rows": [
+        {
+          "l": "NC",
+          "m": "대구",
+          "r": "삼성"
+        },
+        {
+          "l": "두산",
+          "m": "수원",
+          "r": "KT"
+        },
+        {
+          "l": "키움",
+          "m": "광주",
+          "r": "KIA"
+        },
+        {
+          "l": "한화",
+          "m": "잠실",
+          "r": "LG"
+        },
+        {
+          "l": "롯데",
+          "m": "문학",
+          "r": "SSG"
+        }
+      ],
+      "source": "매일경제"
+    },
+    {
+      "type": "dday",
+      "label": "시즌 주요 날짜",
+      "heading": "달력에\n표시하기",
+      "rows": [
+        {
+          "name": "개막전",
+          "region": "5개 구장 2연전",
+          "status": "상위 5개 팀 홈 경기",
+          "d": "3.20"
+        },
+        {
+          "name": "어린이날",
+          "region": "잠실·고척·대전·사직·창원",
+          "status": "격년제 매치업",
+          "d": "5.5"
+        },
+        {
+          "name": "올스타전",
+          "region": "휴식기 7.2~7.7",
+          "status": "후반기는 7.8 시작",
+          "d": "7.3"
+        }
+      ],
+      "source": "매일경제"
+    },
+    {
+      "type": "closing",
+      "summary": "내년 개막은 3월 20일\n5개 구장 동시에",
+      "points": [
+        "올해보다 8일 빠른 개막이다.",
+        "8월 29일까지 팀당 135경기가 먼저 편성됐다."
+      ],
+      "cta": "개막일 잊지 않게\n저장해 두세요",
+      "source": ""
+    }
+  ],
+  "alt_text": "빈 좌석이 보이는 야구장 사진 위에 노란 글씨 '프로야구', 흰 글씨 '내년 프로야구, 언제 시작할까?' 제목",
+  "caption": "내년 프로야구, 몇 월 며칠에 시작할까? ⚾\n\nKBO가 12월 18일 2027시즌 일정을 발표했다. 팀당 144경기씩 총 720경기를 치르고, 개막은 3월 20일로 올해보다 8일 빠르다. 개막전은 지난 시즌 상위 5개 팀 홈에서 열린다. 대구 NC-삼성, 수원 두산-KT, 광주 키움-KIA, 잠실 한화-LG, 문학 롯데-SSG 경기다. 올스타전은 7월 3일이다.\n\n개막일 잊지 않게 저장해 두세요\n\n출처: 매일경제, 한겨레, 동아일보\n표지 사진: Alejandro Gutierrez / Unsplash (자료 사진)\n\n#프로야구 #KBO #2027시즌 #개막전 #야구일정"
+}

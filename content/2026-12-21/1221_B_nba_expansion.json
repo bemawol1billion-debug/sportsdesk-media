@@ -1,0 +1,111 @@
+{
+  "date": "2026.12.21",
+  "weekday": "MON",
+  "style": "bold",
+  "sport_key": "default",
+  "follow_up": false,
+  "sport_en": "BASKETBALL",
+  "tag": "NBA",
+  "post_type": "normal",
+  "content_kind": "news",
+  "topic_kind": "새 소식·제도 변화(리그 확장) · 주제 유형 2·4",
+  "cover_formula": "C3 질문형(결과 숨김)",
+  "event_date": "NBA 이사회 라스베이거스 안건 다음 주(AP 12/17 보도), 시애틀 내년 초 표결",
+  "publish_at": "제안 슬롯(승인 후)",
+  "image": {
+    "tool": "Unsplash 실사 사진",
+    "unsplash_id": "OywyPkrDEvg",
+    "link": "https://unsplash.com/photos/OywyPkrDEvg",
+    "author": "Ryan",
+    "license": "Unsplash License (Unsplash+ 아님, 12/21 확인)",
+    "status": "관중 가득한 농구 경기장 자료 사진(NBA 팀 로고 없음)"
+  },
+  "photo": {
+    "src": "C:/Users/kmins/Desktop/AI workfile/스포츠데스크/cardnews_photos/2026-12-21/basketball_unsplash_OywyPkrDEvg.jpg",
+    "mode": "full",
+    "credit": "사진: Ryan / Unsplash (자료 사진)",
+    "focus": "center 50%"
+  },
+  "evidence": [
+    {
+      "fact": "NBA 이사회가 다음 주 라스베이거스 신생팀 안건, 내년 초 시애틀 복귀 안건 표결(AP 17일 KST 보도). 통과 시 2029-30시즌부터 30→32개 구단, 2004 샬럿 이후 25년 만의 확장. 시애틀은 슈퍼소닉스가 2008 연고 이전 후 21년 만. 라스베이거스는 경기장 건설에 수년",
+      "sources": [
+        "전남일보(연합뉴스, 12/17)",
+        "오마이뉴스(12/18)"
+      ]
+    },
+    {
+      "fact": "확장 드래프트: 구단별 8~9명 보호 방안이 유력(논의 중)",
+      "sources": [
+        "오마이뉴스 1곳(카드엔 '논의 중'으로만)"
+      ]
+    }
+  ],
+  "slides": [
+    {
+      "type": "cover",
+      "keyword": "NBA",
+      "kw_size": 170,
+      "hook": "NBA에 새 팀 2개,\n어느 도시일까?",
+      "sub": "30개 구단 체제가 흔들린다\n[이사회] 표결이 코앞",
+      "badge_v": "?",
+      "badge_l": "새 팀은\n어디에?"
+    },
+    {
+      "type": "text",
+      "label": "무슨 일인가",
+      "heading": "NBA 이사회가\n표결에 나선다",
+      "bullets": [
+        "AP통신은 NBA 이사회가 다음 주 라스베이거스 신생팀 창단안을 표결한다고 전했다.",
+        "시애틀 복귀 안건은 내년 초 투표한다.",
+        "모두 통과하면 2029-30시즌부터 30개 구단이 32개로 늘어난다."
+      ],
+      "source": "전남일보(연합뉴스), 오마이뉴스"
+    },
+    {
+      "type": "dday",
+      "label": "앞으로 일정",
+      "heading": "표결부터\n합류까지",
+      "rows": [
+        {
+          "name": "라스베이거스 안건",
+          "region": "신생팀 창단",
+          "status": "NBA 이사회 표결",
+          "d": "다음 주"
+        },
+        {
+          "name": "시애틀 복귀 안건",
+          "region": "슈퍼소닉스 연고지",
+          "status": "NBA 이사회 표결",
+          "d": "내년 초"
+        },
+        {
+          "name": "새 구단 합류",
+          "region": "32개 구단 체제",
+          "status": "통과 시 예상",
+          "d": "2029-30"
+        }
+      ],
+      "source": "전남일보(연합뉴스), 오마이뉴스"
+    },
+    {
+      "type": "why",
+      "label": "시애틀의 사연",
+      "statement": "21년 만의\n[복귀] 후보",
+      "body": "시애틀은 슈퍼소닉스가 2008년 오클라호마시티로 연고지를 옮긴 뒤 NBA 구단이 없다. 라스베이거스는 경기장을 새로 지어야 해서 수년이 걸린다고 애덤 실버 커미셔너가 말했다.",
+      "source": "전남일보(연합뉴스)"
+    },
+    {
+      "type": "closing",
+      "summary": "NBA, 25년 만에\n새 구단이 생길까",
+      "points": [
+        "표결을 통과하면 2004년 샬럿 이후 첫 확장이다.",
+        "새 팀 선수 수급은 확장 드래프트가 논의 중이다."
+      ],
+      "cta": "농구 좋아하는 친구에게\n보내 주세요",
+      "source": ""
+    }
+  ],
+  "alt_text": "관중이 가득한 농구 경기장 사진 위에 노란 글씨 'NBA', 흰 글씨 'NBA에 새 팀 2개, 어느 도시일까?' 제목",
+  "caption": "NBA에 새 팀 2개가 생긴다면, 어느 도시일까? 🏀\n\nAP통신에 따르면 NBA 이사회는 다음 주 라스베이거스 신생팀 창단안을 표결하고, 내년 초에는 시애틀 복귀 안건을 투표한다. 두 안건이 통과하면 2029-30시즌부터 NBA는 30개 구단에서 32개 구단 체제가 된다. 시애틀은 슈퍼소닉스가 2008년 연고지를 옮긴 뒤 처음 돌아오는 것이고, 라스베이거스는 경기장 건설에 수년이 걸린다. 신생팀 선수 수급을 위한 확장 드래프트도 논의되고 있다.\n\n농구 좋아하는 친구에게 이 카드를 보내 주세요\n\n출처: 전남일보(연합뉴스), 오마이뉴스\n표지 사진: Ryan / Unsplash (자료 사진)\n\n#NBA #라스베이거스 #시애틀 #슈퍼소닉스 #농구"
+}
