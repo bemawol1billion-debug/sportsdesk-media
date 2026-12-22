@@ -1,0 +1,125 @@
+{
+  "date": "2026.12.22",
+  "weekday": "TUE",
+  "style": "bold",
+  "sport_key": "default",
+  "post_type": "normal",
+  "follow_up": false,
+  "growth_rules": "벤치마크 규칙 1(당일성)·2(한 덩어리)·3(이모지 라벨 캡션)·6(댓글 주제 투표)",
+  "sport_en": "BASEBALL",
+  "tag": "KBO",
+  "content_kind": "news",
+  "topic_kind": "새 소식(당일 공식 발표) · 주제 유형 2",
+  "cover_formula": "C1 숫자 충격(질문형, 결과 숨김)",
+  "publish_at": "12/22 14:30",
+  "image": {
+    "tool": "Unsplash 실사 사진",
+    "unsplash_id": "XqPdsU9Xi-Q",
+    "link": "https://unsplash.com/photos/XqPdsU9Xi-Q",
+    "author": "luke fancher",
+    "license": "Unsplash License (Unsplash+ 아님, 12/22 확인)",
+    "status": "마운드 투수 자료 사진(선수 아님)"
+  },
+  "photo": {
+    "src": "C:/Users/kmins/Desktop/AI workfile/스포츠데스크/cardnews_photos/2026-12-22/pitcher_unsplash_XqPdsU9Xi-Q.jpg",
+    "mode": "full",
+    "credit": "사진: luke fancher / Unsplash (자료 사진)",
+    "focus": "center 45%"
+  },
+  "evidence": [
+    {
+      "fact": "KT가 22일 마이클 로렌젠(34)과 총액 100만 달러(계약금 20만+연봉 80만) 계약",
+      "sources": [
+        "뉴스핌",
+        "엑스포츠뉴스",
+        "기호일보",
+        "경향신문"
+      ]
+    },
+    {
+      "fact": "MLB 올스타 출신, ML 57승, 노히트노런 경력",
+      "sources": [
+        "엑스포츠뉴스(ML 57승·올스타)",
+        "머니투데이(ML 57승 노히터)",
+        "경향신문(노히트노런)"
+      ]
+    },
+    {
+      "fact": "2027시즌 중 MLB 오퍼 시 이적 가능 조항",
+      "sources": [
+        "뉴스핌",
+        "엑스포츠뉴스",
+        "경향신문"
+      ]
+    }
+  ],
+  "slides": [
+    {
+      "type": "cover",
+      "keyword": "KT 새 외국인",
+      "kw_size": 120,
+      "hook": "KT가 데려온\n새 에이스의 정체?",
+      "sub": "[MLB] 경력이 화려한 34세 우완\n[얼마]에 계약했을까",
+      "badge_v": "?",
+      "badge_l": "계약 규모는?"
+    },
+    {
+      "type": "text",
+      "label": "무슨 일인가",
+      "heading": "KT, 외국인 투수\n로렌젠 영입",
+      "bullets": [
+        "KT 위즈가 12월 22일 새 외국인 투수 마이클 로렌젠(34)과 계약했다.",
+        "총액은 100만 달러로, 계약금 20만 달러와 연봉 80만 달러다.",
+        "MLB 올스타 출신 우완 투수다."
+      ],
+      "source": "뉴스핌, 엑스포츠뉴스, 기호일보"
+    },
+    {
+      "type": "stats",
+      "label": "숫자로 보는 계약",
+      "heading": "한눈에\n정리하기",
+      "stats": [
+        {
+          "v": "100만$",
+          "l": "총액",
+          "size": 84
+        },
+        {
+          "v": "20만$",
+          "l": "계약금",
+          "size": 84
+        },
+        {
+          "v": "80만$",
+          "l": "연봉",
+          "size": 84
+        },
+        {
+          "v": "57승",
+          "l": "MLB 통산\n(보도 기준)",
+          "size": 84
+        }
+      ],
+      "source": "엑스포츠뉴스, 머니투데이, 기호일보"
+    },
+    {
+      "type": "why",
+      "label": "계약 조건",
+      "statement": "시즌 중에도\n[미국 복귀] 가능",
+      "body": "보도에 따르면 이번 계약에는 2027시즌 중 MLB 구단의 제안을 받으면 이적할 수 있는 조항이 들어 있다. KT는 에이스 역할을 기대한다고 밝혔다.",
+      "source": "뉴스핌, 엑스포츠뉴스, 경향신문"
+    },
+    {
+      "type": "closing",
+      "summary": "KT, 로렌젠과\n총액 100만 달러 계약",
+      "points": [
+        "MLB 올스타 출신 34세 우완 투수다.",
+        "시즌 중 MLB 오퍼 시 이적 가능 조항이 포함됐다."
+      ],
+      "cta": "다음에 볼 주제,\n댓글로 골라 주세요",
+      "source": ""
+    }
+  ],
+  "alt_text": "마운드에 선 야구 투수 사진 위에 노란 글씨 'KT 새 외국인', 흰 글씨 'KT가 데려온 새 에이스의 정체?' 제목",
+  "caption": "🚨 KT가 데려온 새 외국인 에이스, 몸값은 얼마일까?\n\nKT 위즈가 22일 새 외국인 투수 마이클 로렌젠(34)과 계약했다.\n\n📊 총액 100만 달러\n• 계약금 20만 달러\n• 연봉 80만 달러\n\n✅ MLB 올스타 출신 우완, 보도 기준 MLB 통산 57승\n✅ 2027시즌 중 MLB 구단 제안을 받으면 이적할 수 있는 조항 포함\n\n다음에 보고 싶은 주제를 댓글로 골라 주세요 👇\n1 스키장 안전  2 러닝 부상 예방  3 겨울 체육시설\n가장 많이 나온 주제로 다음 카드를 만듭니다.\n\n출처: 뉴스핌, 엑스포츠뉴스, 기호일보, 경향신문\n표지 사진: luke fancher / Unsplash (자료 사진)\n\n#KT위즈 #로렌젠 #KBO #프로야구 #외국인투수"
+}
