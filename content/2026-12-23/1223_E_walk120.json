@@ -1,0 +1,97 @@
+{
+  "date": "2026.12.23",
+  "weekday": "WED",
+  "style": "bold",
+  "sport_key": "default",
+  "post_type": "normal",
+  "follow_up": false,
+  "growth_rules": "규칙1 마감(D-n 재알림 후보 2/13·2/17)·2 한 덩어리 일정·3 이모지 캡션",
+  "sport_en": "SPORTS INFO",
+  "tag": "걷기대회",
+  "content_kind": "info",
+  "topic_kind": "생활정보(일반인 참여 대회) · 주제 유형 5",
+  "cover_formula": "C4 마감(질문형)",
+  "publish_at": "12/23 21:00",
+  "image": {
+    "tool": "Unsplash 실사 사진",
+    "unsplash_id": "OmYH4h2wOd8",
+    "link": "https://unsplash.com/photos/OmYH4h2wOd8",
+    "author": "Thomas Marquize",
+    "license": "Unsplash License (free 필터, Unsplash+ 아님, 12/23 확인)",
+    "status": "산길을 걷는 사람들 자료 사진"
+  },
+  "photo": {
+    "src": "C:/Users/kmins/Desktop/AI workfile/스포츠데스크/cardnews_photos/2026-12-23/walk_unsplash_OmYH4h2wOd8.jpg",
+    "mode": "full",
+    "credit": "사진: Thomas Marquize / Unsplash (자료 사진)",
+    "focus": "center 55%"
+  },
+  "evidence": [
+    {
+      "fact": "제20회 120Km 무박만세걷기(120Km 나이트워크), 2027.2.27~28, 접수 2.20까지(참가비 납부 기준)",
+      "sources": [
+        "한국체육진흥회 공식 누리집 1곳"
+      ]
+    },
+    {
+      "fact": "참가비·코스·장소는 확인하지 못해 카드에 쓰지 않음",
+      "sources": [
+        "-"
+      ]
+    }
+  ],
+  "slides": [
+    {
+      "type": "cover",
+      "keyword": "무박 걷기",
+      "kw_size": 120,
+      "hook": "120km를 무박으로\n걷는 대회가 있다?",
+      "sub": "3.1절 기념 [나이트워크]\n[접수]는 언제까지?",
+      "badge_v": "?",
+      "badge_l": "접수는\n언제까지?"
+    },
+    {
+      "type": "text",
+      "label": "어떤 대회인가",
+      "heading": "3.1절 기념\n무박 걷기",
+      "bullets": [
+        "3.1절 108주년을 기념한 제20회 120Km 무박만세걷기다.",
+        "공식 종목 이름은 '120Km 나이트워크'다.",
+        "한국체육진흥회가 여는 걷기 행사 가운데 하나다."
+      ],
+      "source": "한국체육진흥회 공식 누리집"
+    },
+    {
+      "type": "dday",
+      "label": "일정",
+      "heading": "대회일과\n접수 마감",
+      "rows": [
+        {
+          "name": "대회일",
+          "region": "2027년 2월 27일(토)~28일(일)",
+          "status": "120Km 나이트워크",
+          "d": "2/27"
+        },
+        {
+          "name": "접수 마감",
+          "region": "2027년 2월 20일까지",
+          "status": "참가비 납부 기준",
+          "d": "2/20"
+        }
+      ],
+      "source": "한국체육진흥회 공식 누리집"
+    },
+    {
+      "type": "closing",
+      "summary": "2/27~28 무박 120Km, 접수는 2/20까지",
+      "points": [
+        "참가비 납부 기준으로 2월 20일 마감이다.",
+        "참가비·코스는 공식 누리집에서 확인한다."
+      ],
+      "cta": "함께 걸을 친구가 있나요?\n댓글로 알려 주세요",
+      "source": ""
+    }
+  ],
+  "alt_text": "산길을 걷는 사람들 사진 위에 노란 글씨 '무박 걷기', 흰 글씨 '120km를 무박으로 걷는 대회가 있다?' 제목",
+  "caption": "🚶 120km를 무박으로 걷는 대회, 접수는 언제까지일까?\n\n한국체육진흥회가 3.1절 108주년을 기념해 제20회 120Km 무박만세걷기(120Km 나이트워크)를 연다.\n\n📅 대회: 2027년 2월 27일(토)~28일(일)\n📅 접수: 2월 20일까지(참가비 납부 기준)\n✅ 종목: 120Km 나이트워크\n⚠️ 참가비와 코스는 공식 누리집에서 확인하자\n\n함께 도전하고 싶은 친구가 있다면 댓글로 알려 주세요 👇\n\n출처: 한국체육진흥회 공식 누리집\n표지 사진: Thomas Marquize / Unsplash (자료 사진)\n\n#무박걷기 #나이트워크 #한국체육진흥회 #걷기대회 #3월1일"
+}

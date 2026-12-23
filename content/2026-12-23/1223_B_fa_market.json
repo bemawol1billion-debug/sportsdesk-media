@@ -1,0 +1,154 @@
+{
+  "date": "2026.12.23",
+  "weekday": "WED",
+  "style": "bold",
+  "sport_key": "default",
+  "post_type": "normal",
+  "follow_up": false,
+  "growth_rules": "규칙2 한 덩어리(표)·3 이모지 캡션·4 숫자 훅(22명)·5 일상 연결 대신 예상 댓글",
+  "sport_en": "BASEBALL",
+  "tag": "FA",
+  "content_kind": "info",
+  "topic_kind": "새 소식(FA 시장 현황) · 주제 유형 2",
+  "cover_formula": "C1 질문형(누가 팀을 옮겼나?)",
+  "publish_at": "12/23 16:30",
+  "image": {
+    "tool": "Unsplash 실사 사진(12/2 사용분 재사용)",
+    "unsplash_id": "b9MiAsCRC-g",
+    "link": "https://unsplash.com/photos/b9MiAsCRC-g",
+    "author": "Hui Ling Chua",
+    "license": "Unsplash License",
+    "status": "야구 자료 사진"
+  },
+  "photo": {
+    "src": "C:/Users/kmins/Desktop/AI workfile/스포츠데스크/cardnews_photos/2026-12-23/baseball_unsplash_b9MiAsCRC-g.jpg",
+    "mode": "full",
+    "credit": "사진: Hui Ling Chua / Unsplash (자료 사진)",
+    "focus": "center 50%"
+  },
+  "evidence": [
+    {
+      "fact": "20일 현재 22명 중 13명 계약, 9명 협상, 이적 3명(구자욱 8년 308억·홍창기 4년 100억·김호령 4년 55억)",
+      "sources": [
+        "연합뉴스 12/20",
+        "조선일보 12/21(제목)"
+      ]
+    },
+    {
+      "fact": "친정 첫 방문 일정 김호령 3/20 광주·홍창기 4/9 잠실·구자욱 4/16 인천",
+      "sources": [
+        "조선일보 12/21 1곳"
+      ]
+    },
+    {
+      "fact": "21일 두산이 박동원 4년 최대 50억 계약·배정대 영입(금액 미확인)",
+      "sources": [
+        "세계일보 12/21",
+        "뉴스1(코리아데일리 제목)"
+      ]
+    }
+  ],
+  "slides": [
+    {
+      "type": "cover",
+      "keyword": "FA 시장",
+      "kw_size": 130,
+      "hook": "FA 22명,\n누가 팀을 옮겼나?",
+      "sub": "프로야구 [FA 22명]의 행선지\n지금까지 [어떻게] 됐을까",
+      "badge_v": "?",
+      "badge_l": "누가\n옮겼나?"
+    },
+    {
+      "type": "stats",
+      "label": "20일 현재 계약 현황",
+      "heading": "22명의\n행선지",
+      "stats": [
+        {
+          "v": "22명",
+          "l": "FA 시장에\n나온 선수",
+          "size": 80
+        },
+        {
+          "v": "13명",
+          "l": "계약 완료",
+          "size": 80
+        },
+        {
+          "v": "9명",
+          "l": "협상 중",
+          "size": 80
+        },
+        {
+          "v": "3명",
+          "l": "팀을 옮긴 선수",
+          "size": 80
+        }
+      ],
+      "source": "연합뉴스"
+    },
+    {
+      "type": "dday",
+      "label": "팀을 옮긴 3명",
+      "heading": "이적생\n몸값 정리",
+      "rows": [
+        {
+          "name": "구자욱",
+          "region": "삼성 → SSG",
+          "status": "8년 총액 308억 원",
+          "d": "308억"
+        },
+        {
+          "name": "홍창기",
+          "region": "LG → KIA",
+          "status": "4년 총액 100억 원",
+          "d": "100억"
+        },
+        {
+          "name": "김호령",
+          "region": "KIA → 키움",
+          "status": "4년 총액 55억 원",
+          "d": "55억"
+        }
+      ],
+      "source": "연합뉴스, 조선일보"
+    },
+    {
+      "type": "dday",
+      "label": "친정 첫 방문",
+      "heading": "새 유니폼,\n옛 홈구장",
+      "rows": [
+        {
+          "name": "김호령",
+          "region": "3월 20일 · 광주",
+          "status": "개막전, 친정 KIA 홈",
+          "d": "3/20"
+        },
+        {
+          "name": "홍창기",
+          "region": "4월 9일 · 잠실",
+          "status": "친정 LG 홈",
+          "d": "4/9"
+        },
+        {
+          "name": "구자욱",
+          "region": "4월 16일 · 인천",
+          "status": "SSG 홈에서 친정 삼성전",
+          "d": "4/16"
+        }
+      ],
+      "source": "조선일보(스포츠조선)"
+    },
+    {
+      "type": "closing",
+      "summary": "20일까지 이적 3명, 21일 두산이 2명 더",
+      "points": [
+        "20일 현재 13명 계약, 9명 협상 중이었다.",
+        "21일 두산이 박동원(4년 최대 50억)·배정대를 영입했다."
+      ],
+      "cta": "아직 남은 FA, 어느 팀에 갈까요?\n예상을 댓글로 남겨 주세요",
+      "source": ""
+    }
+  ],
+  "alt_text": "야구 사진 위에 노란 글씨 'FA 시장', 흰 글씨 'FA 22명, 누가 팀을 옮겼나?' 제목",
+  "caption": "⚾ 프로야구 FA 22명 중 지금까지 팀을 옮긴 선수는 누구일까?\n\n20일 현재 FA 시장에 나온 22명 가운데 13명이 계약했고 9명은 협상 중이다.\n\n📊 구자욱 삼성→SSG, 8년 총액 308억 원\n📊 홍창기 LG→KIA, 4년 총액 100억 원\n📊 김호령 KIA→키움, 4년 총액 55억 원\n✅ 계약한 13명 중 나머지 10명은 원소속팀에 남았다\n✅ 21일에는 두산이 LG 출신 포수 박동원(4년 최대 50억 원)과 배정대를 영입했다\n📅 새 팀의 친정 첫 방문: 김호령 3/20 광주, 홍창기 4/9 잠실, 구자욱 4/16 인천\n\n아직 계약하지 않은 선수들은 어느 팀 유니폼을 입을까요? 예상을 댓글로 남겨 주세요 👇\n\n출처: 연합뉴스, 조선일보(스포츠조선), 세계일보, 뉴스1\n표지 사진: Hui Ling Chua / Unsplash (자료 사진)\n\n#프로야구 #KBO #FA #구자욱 #홍창기"
+}

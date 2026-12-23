@@ -1,0 +1,117 @@
+{
+  "date": "2026.12.23",
+  "weekday": "WED",
+  "style": "bold",
+  "sport_key": "default",
+  "post_type": "normal",
+  "follow_up": false,
+  "growth_rules": "규칙3 이모지 캡션·6 댓글 질문(약속 주제 2 러닝 부상 예방)",
+  "sport_en": "SPORTS INFO",
+  "tag": "겨울 운동",
+  "content_kind": "info",
+  "topic_kind": "생활정보(겨울 운동 안전) · 주제 유형 3",
+  "cover_formula": "C10 참여 권유(질문형)",
+  "publish_at": "12/23 19:30",
+  "image": {
+    "tool": "Unsplash 실사 사진(11/10 사용분 재사용)",
+    "unsplash_id": "ynym_ftLYdE",
+    "link": "https://unsplash.com/photos/ynym_ftLYdE",
+    "author": "Chad Stembridge",
+    "license": "Unsplash License",
+    "status": "러너 자료 사진"
+  },
+  "photo": {
+    "src": "C:/Users/kmins/Desktop/AI workfile/스포츠데스크/cardnews_photos/2026-12-23/run1_unsplash_ynym_ftLYdE.jpg",
+    "mode": "full",
+    "credit": "사진: C. Stembridge / Unsplash (자료 사진)",
+    "focus": "center 50%"
+  },
+  "evidence": [
+    {
+      "fact": "겨울 운동 오전 10시~오후 2시, 50분 안팎·급락한 날 단축, 이틀에 한 번, 옷 여러 겹·장갑·땀복 지양, 새벽·밤 피하기",
+      "sources": [
+        "복지로 복지뉴스(노컷뉴스 제휴 기사, 2010)"
+      ]
+    },
+    {
+      "fact": "얇은 옷 여러 벌·장갑, 준비운동 10분",
+      "sources": [
+        "경기일보",
+        "서울시 건강해GYM 블로그"
+      ]
+    }
+  ],
+  "slides": [
+    {
+      "type": "cover",
+      "keyword": "겨울 운동",
+      "kw_size": 120,
+      "hook": "추운 날 달리기,\n몇 시가 안전할까?",
+      "sub": "[시간대]·[시간]·[옷차림]\n겨울 운동 체크리스트",
+      "badge_v": "?",
+      "badge_l": "몇 시가\n안전?"
+    },
+    {
+      "type": "stats",
+      "label": "겨울 운동 숫자",
+      "heading": "이 숫자만\n기억하자",
+      "stats": [
+        {
+          "v": "오전 10시~\n오후 2시",
+          "l": "가장 따뜻한\n시간대",
+          "size": 44
+        },
+        {
+          "v": "50분",
+          "l": "꾸준히 하기 좋은 시간\n(급락한 날은 줄이기)",
+          "size": 84
+        },
+        {
+          "v": "이틀에 1번",
+          "l": "효과를 유지하는\n운동 빈도",
+          "size": 56
+        },
+        {
+          "v": "10분",
+          "l": "실내에서 하는\n가벼운 준비운동",
+          "size": 84
+        }
+      ],
+      "source": "복지로(복지뉴스), 서울시 건강해GYM"
+    },
+    {
+      "type": "text",
+      "label": "옷차림",
+      "heading": "땀복 말고\n여러 겹",
+      "bullets": [
+        "얇은 옷을 여러 벌 껴입고 장갑을 낀다. 맨손이면 넘어질 때 크게 다칠 수 있다.",
+        "귀까지 덮는 모자와 목도리로 머리와 목을 보호한다.",
+        "통풍이 안 되는 땀복은 피하고, 운동 뒤 땀이 식기 전에 샤워한다."
+      ],
+      "source": "복지로(복지뉴스), 경기일보"
+    },
+    {
+      "type": "text",
+      "label": "피할 것",
+      "heading": "이런 때는\n쉬어 가자",
+      "bullets": [
+        "새벽이나 늦은 밤 운동은 피하고 해가 떠 있을 때 한다.",
+        "과격한 운동은 자제한다. 처음엔 10~20분으로 시작한다.",
+        "기온이 급격히 떨어진 날은 운동 시간을 줄인다."
+      ],
+      "source": "복지로(복지뉴스)"
+    },
+    {
+      "type": "closing",
+      "summary": "낮 시간, 50분 안팎, 여러 겹",
+      "points": [
+        "오전 10시~오후 2시에 운동한다.",
+        "준비운동은 빼먹지 않는다."
+      ],
+      "cta": "겨울에 하는 운동은?\n댓글로 알려 주세요",
+      "source": ""
+    }
+  ],
+  "alt_text": "달리는 사람 사진 위에 노란 글씨 '겨울 운동', 흰 글씨 '추운 날 달리기, 몇 시가 안전할까?' 제목",
+  "caption": "🏃 겨울 운동, 몇 시에 하는 게 안전할까?\n\n기온이 내려갈수록 근육이 움츠러들어 안전사고 위험이 커진다.\n\n✅ 시간대: 해가 떠 있는 오전 10시~오후 2시\n✅ 시간: 50분 안팎, 기온이 급격히 떨어진 날은 줄이기\n✅ 옷: 얇은 옷 여러 벌과 장갑, 통풍 안 되는 땀복은 피하기\n✅ 준비운동: 관절을 돌려 충분히 풀기\n⚠️ 새벽·늦은 밤 운동은 피하기\n\n겨울에 하는 운동 하나를 댓글로 알려 주세요 👇\n\n출처: 복지로(복지뉴스), 경기일보, 서울시 건강해GYM\n표지 사진: C. Stembridge / Unsplash (자료 사진)\n\n#겨울운동 #러닝 #겨울러닝 #준비운동 #생활체육"
+}

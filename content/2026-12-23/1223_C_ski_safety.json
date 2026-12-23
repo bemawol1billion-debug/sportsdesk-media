@@ -1,0 +1,112 @@
+{
+  "date": "2026.12.23",
+  "weekday": "WED",
+  "style": "bold",
+  "sport_key": "default",
+  "post_type": "normal",
+  "follow_up": false,
+  "growth_rules": "규칙3 이모지 캡션·6 댓글 질문(지난 댓글 주제 투표 0건 — 약속 주제 1·2 모두 제작)",
+  "sport_en": "SPORTS INFO",
+  "tag": "스키장",
+  "content_kind": "info",
+  "topic_kind": "생활정보(겨울 레저 안전) · 주제 유형 3",
+  "cover_formula": "C10 참여 권유(질문형)",
+  "publish_at": "12/23 18:00",
+  "image": {
+    "tool": "Unsplash 실사 사진",
+    "unsplash_id": "nlAK4AWupEY",
+    "link": "https://unsplash.com/photos/nlAK4AWupEY",
+    "author": "Andrei Stefan",
+    "license": "Unsplash License (무료 download 링크 확인, Unsplash+ 아님)",
+    "status": "리프트 아래 스키어 자료 사진"
+  },
+  "photo": {
+    "src": "C:/Users/kmins/Desktop/AI workfile/스포츠데스크/cardnews_photos/2026-12-23/ski_unsplash_nlAK4AWupEY.jpg",
+    "mode": "full",
+    "credit": "사진: Andrei Stefan / Unsplash (자료 사진)",
+    "focus": "center 50%"
+  },
+  "evidence": [
+    {
+      "fact": "보호장구 착용·준비운동·초보자 기초 동작과 수준에 맞는 슬로프·자주 휴식·이어폰/스마트폰 자제",
+      "sources": [
+        "에듀인뉴스(행안부 안내, 2018 기사)",
+        "대한안전교육협회 블로그",
+        "사이언스타임스(힘찬병원)"
+      ]
+    },
+    {
+      "fact": "코스 가장자리에서 휴식·급정지, 이어폰·스마트폰 사고 위험",
+      "sources": [
+        "신협 블로그(1곳)",
+        "행안부 안내 기사 1곳"
+      ]
+    },
+    {
+      "fact": "사고 통계는 2018년 자료라 카드에 쓰지 않음",
+      "sources": [
+        "-"
+      ]
+    }
+  ],
+  "slides": [
+    {
+      "type": "cover",
+      "keyword": "스키장 안전",
+      "kw_size": 110,
+      "hook": "슬로프 타기 전,\n이것부터 챙겼나?",
+      "sub": "겨울 레저 철 [안전 수칙]\n타기 전 [점검표]로 정리했다",
+      "badge_v": "?",
+      "badge_l": "준비물은?"
+    },
+    {
+      "type": "text",
+      "label": "타기 전",
+      "heading": "헬멧부터\n쓰고 타라",
+      "bullets": [
+        "헬멧, 손목·무릎 보호대, 장갑을 내 몸에 맞게 착용한다.",
+        "어린이는 반드시 헬멧을 쓴다.",
+        "허리·무릎·손목·발목을 풀어 주는 준비운동을 먼저 한다."
+      ],
+      "source": "에듀인뉴스(행정안전부 안내), 사이언스타임스"
+    },
+    {
+      "type": "dday",
+      "label": "탈 때",
+      "heading": "이렇게\n타세요",
+      "rows": [
+        {
+          "name": "초보자",
+          "region": "기초 동작부터",
+          "status": "넘어지고 일어나는 법을 익히고 강습 받기",
+          "d": "초보"
+        },
+        {
+          "name": "이어폰·스마트폰",
+          "region": "타는 중에는",
+          "status": "쓰면 사고로 이어지기 쉽다",
+          "d": "금지"
+        },
+        {
+          "name": "휴식",
+          "region": "추우면 쉽게 지친다",
+          "status": "자주 쉬고, 코스 가장자리에서",
+          "d": "자주"
+        }
+      ],
+      "source": "에듀인뉴스(행정안전부 안내), 대한안전교육협회"
+    },
+    {
+      "type": "closing",
+      "summary": "헬멧, 준비운동, 내 수준의 슬로프",
+      "points": [
+        "보호장구는 몸에 맞게 착용한다.",
+        "초보자는 기초 동작·강습부터 시작한다."
+      ],
+      "cta": "스키장 갈 때 꼭 챙기는 것은?\n댓글로 알려 주세요",
+      "source": ""
+    }
+  ],
+  "alt_text": "스키장 리프트 아래를 내려오는 스키어 사진 위에 노란 글씨 '스키장 안전', 흰 글씨 '슬로프 타기 전, 이것부터 챙겼나?' 제목",
+  "caption": "⛷ 스키장 가기 전, 점검표 5가지 챙겼나요?\n\n겨울 레저 철이다. 슬로프에서 다치지 않으려면 타기 전 점검이 먼저다.\n\n✅ 헬멧·손목·무릎 보호대·장갑을 내 몸에 맞게 착용\n✅ 타기 전 준비운동으로 허리·무릎·손목·발목 풀기\n✅ 초보자는 넘어지고 일어나는 기초 동작이나 강습부터\n✅ 이어폰·스마트폰을 쓰며 타지 않기\n✅ 추우면 쉽게 지치니 자주, 코스 가장자리에서 쉬기\n\n스키장 갈 때 꼭 챙기는 것 하나를 댓글로 알려 주세요 👇\n\n출처: 에듀인뉴스(행정안전부 안내), 사이언스타임스, 대한안전교육협회\n표지 사진: Andrei Stefan / Unsplash (자료 사진)\n\n#스키장 #스키 #스노보드 #겨울스포츠 #안전수칙"
+}

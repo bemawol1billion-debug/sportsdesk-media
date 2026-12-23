@@ -1,0 +1,133 @@
+{
+  "date": "2026.12.23",
+  "weekday": "WED",
+  "style": "bold",
+  "sport_key": "default",
+  "post_type": "normal",
+  "follow_up": false,
+  "growth_rules": "규칙1 당일성(22일 발표)·2 한 덩어리·3 이모지 라벨 캡션",
+  "sport_en": "BASKETBALL",
+  "tag": "여자농구",
+  "content_kind": "info",
+  "topic_kind": "새 소식(올스타 팬 투표 결과) · 주제 유형 2",
+  "cover_formula": "C1 질문형(1위는 누구?)",
+  "publish_at": "12/23 15:00",
+  "image": {
+    "tool": "Unsplash 실사 사진(12/13 사용분 재사용)",
+    "unsplash_id": "AddAnDkkovM",
+    "link": "https://unsplash.com/photos/AddAnDkkovM",
+    "author": "Tom Briskey",
+    "license": "Unsplash License",
+    "status": "농구 자료 사진"
+  },
+  "photo": {
+    "src": "C:/Users/kmins/Desktop/AI workfile/스포츠데스크/cardnews_photos/2026-12-23/basketball_unsplash_AddAnDkkovM.jpg",
+    "mode": "full",
+    "credit": "사진: T. Briskey / Unsplash (자료 사진)",
+    "focus": "center 40%"
+  },
+  "evidence": [
+    {
+      "fact": "노구치 사쿠라 2만 8494표 1위, 이소희 2만 6385표 2위(2109표 차), 김단비 7위 2만 1973표·18회 연속 최다 기록, 정현·송윤하 첫 선정",
+      "sources": [
+        "조선일보 12/22",
+        "한스경제(제목)",
+        "점프볼(제목)"
+      ]
+    },
+    {
+      "fact": "변하정·변소정 WKBL 첫 자매 올스타, 올스타 감독·코치 구성",
+      "sources": [
+        "조선일보 1곳"
+      ]
+    }
+  ],
+  "slides": [
+    {
+      "type": "cover",
+      "keyword": "WKBL 올스타",
+      "kw_size": 104,
+      "hook": "팬 투표 1위,\n올해는 누구?",
+      "sub": "여자농구 올스타 [팬 투표] 결과\n[기록]까지 쏟아졌다",
+      "badge_v": "?",
+      "badge_l": "1위는\n누구?"
+    },
+    {
+      "type": "stats",
+      "label": "팬 투표 결과",
+      "heading": "1위와 2위,\n2,109표 차",
+      "stats": [
+        {
+          "v": "2만 8,494",
+          "l": "1위 노구치 사쿠라\n(신한은행)",
+          "size": 60
+        },
+        {
+          "v": "2만 6,385",
+          "l": "2위 이소희\n(BNK)",
+          "size": 60
+        },
+        {
+          "v": "2,109표",
+          "l": "1·2위 표 차",
+          "size": 64
+        },
+        {
+          "v": "2만 1,973",
+          "l": "7위 김단비\n(우리은행)",
+          "size": 60
+        }
+      ],
+      "source": "조선일보"
+    },
+    {
+      "type": "text",
+      "label": "올스타 기록",
+      "heading": "기록이\n쏟아졌다",
+      "bullets": [
+        "김단비는 18회 연속 올스타가 돼 본인이 가진 역대 최다 연속 선정 기록을 넘어섰다.",
+        "정현(하나은행)과 송윤하(KB)가 처음으로 올스타에 뽑혔다.",
+        "변하정(우리은행)과 변소정(BNK)은 WKBL 첫 '자매 올스타'다."
+      ],
+      "source": "조선일보, 한스경제, 점프볼"
+    },
+    {
+      "type": "dday",
+      "label": "올스타 페스티벌",
+      "heading": "1월 9~10일,\n청주에서",
+      "rows": [
+        {
+          "name": "올스타 페스티벌",
+          "region": "청주체육관",
+          "status": "내년 1월 9~10일",
+          "d": "1/9"
+        },
+        {
+          "name": "팀 무스",
+          "region": "주장 노구치 사쿠라",
+          "status": "최윤아 감독(신한은행)",
+          "d": "무스"
+        },
+        {
+          "name": "팀 베니",
+          "region": "주장 이소희",
+          "status": "김완수 감독(KB)",
+          "d": "베니"
+        }
+      ],
+      "source": "조선일보"
+    },
+    {
+      "type": "closing",
+      "summary": "노구치 1위, 김단비 18회 연속",
+      "points": [
+        "1위 노구치 사쿠라, 2만 8,494표.",
+        "올스타 페스티벌은 1월 9~10일 청주."
+      ],
+      "cta": "어느 팀을 응원하나요?\n무스·베니, 댓글로 알려 주세요",
+      "source": ""
+    }
+  ],
+  "alt_text": "농구 코트 사진 위에 노란 글씨 'WKBL 올스타', 흰 글씨 '팬 투표 1위, 올해는 누구?' 제목",
+  "caption": "🏀 여자농구 올스타 팬 투표, 1위는 누구일까?\n\nWKBL이 2026-2027 올스타 팬 투표 결과를 22일 발표했다.\n\n📊 1위 노구치 사쿠라(신한은행) 2만 8,494표\n📊 2위 이소희(BNK) 2만 6,385표, 표 차 2,109표\n✅ 김단비(우리은행) 18회 연속 올스타, 본인 최다 연속 기록 경신\n✅ 정현(하나은행)·송윤하(KB) 첫 올스타\n✅ 변하정(우리은행)·변소정(BNK) WKBL 첫 자매 올스타\n📅 올스타 페스티벌 1월 9~10일 청주체육관\n\n팀 무스와 팀 베니, 어느 팀을 응원할지 댓글로 알려 주세요 👇\n\n출처: 조선일보, 한스경제, 점프볼\n표지 사진: T. Briskey / Unsplash (자료 사진)\n\n#WKBL #여자농구 #올스타 #노구치사쿠라 #김단비"
+}
