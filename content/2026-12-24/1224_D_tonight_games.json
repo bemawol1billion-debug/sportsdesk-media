@@ -1,0 +1,116 @@
+{
+  "date": "2026.12.24",
+  "weekday": "THU",
+  "style": "bold",
+  "sport_key": "default",
+  "post_type": "normal",
+  "follow_up": false,
+  "content_kind": "info",
+  "sport_en": "SPORTS INFO",
+  "tag": "오늘의 경기",
+  "topic_kind": "생활정보(관람 일정) · 주제 유형 3",
+  "cover_formula": "C8 질문형",
+  "growth_rules": "규칙1 당일성·2 한 덩어리 일정표·3 이모지 캡션",
+  "publish_at": "12/24 15:30",
+  "image": {
+    "tool": "Unsplash 실사(12/20 사용분 재사용)",
+    "unsplash_id": "pQ7zEPDgzYM",
+    "author": "Olya Brunelli",
+    "license": "Unsplash License"
+  },
+  "photo": {
+    "src": "C:/Users/kmins/Desktop/AI workfile/스포츠데스크/cardnews_photos/2026-12-24/d_basketball_pQ7zEPDgzYM.jpg",
+    "mode": "full",
+    "credit": "사진: Olya Brunelli / Unsplash (자료 사진)",
+    "focus": "center 40%"
+  },
+  "evidence": [
+    {
+      "fact": "24일 오늘의 경기: 프로농구 KCC-DB 사직·kt-정관장 수원, 프로배구 KB-삼성화재 평택·흥국생명-SOOP 인천 삼산(이상 19시), 탁구 종합선수권 9:30 제천, 스피드스케이팅 14시 태릉, 배드민턴 국가대표 선발전 10시 밀양",
+      "sources": [
+        "연합뉴스 '오늘의 경기'(네이트) 1곳"
+      ]
+    }
+  ],
+  "slides": [
+    {
+      "type": "cover",
+      "keyword": "오늘 직관",
+      "kw_size": 104,
+      "hook": "크리스마스이브,\n오늘 밤 갈 경기장은?",
+      "sub": "[농구·배구] 저녁 7시 경기\n[전국 대회]도 열린다",
+      "badge_v": "?",
+      "badge_l": "어디로\n갈까?"
+    },
+    {
+      "type": "dday",
+      "label": "오늘 19시",
+      "heading": "농구·배구\n저녁 경기",
+      "rows": [
+        {
+          "name": "프로농구",
+          "region": "부산 사직체육관",
+          "status": "KCC - DB",
+          "d": "19시"
+        },
+        {
+          "name": "프로농구",
+          "region": "수원 kt 소닉붐 아레나",
+          "status": "kt - 정관장",
+          "d": "19시"
+        },
+        {
+          "name": "프로배구",
+          "region": "평택 이충문화체육관",
+          "status": "KB손해보험 - 삼성화재",
+          "d": "19시"
+        },
+        {
+          "name": "프로배구",
+          "region": "인천 삼산월드체육관",
+          "status": "흥국생명 - SOOP",
+          "d": "19시"
+        }
+      ],
+      "source": "연합뉴스"
+    },
+    {
+      "type": "dday",
+      "label": "오늘 전국 대회",
+      "heading": "낮에 열린\n종목들",
+      "rows": [
+        {
+          "name": "탁구",
+          "region": "제천체육관",
+          "status": "전국남녀종합선수권대회",
+          "d": "9:30"
+        },
+        {
+          "name": "배드민턴",
+          "region": "밀양시배드민턴경기장",
+          "status": "2027 국가대표 선발전",
+          "d": "10시"
+        },
+        {
+          "name": "스피드스케이팅",
+          "region": "태릉국제스케이트장",
+          "status": "전국 스프린트·종합선수권",
+          "d": "14시"
+        }
+      ],
+      "source": "연합뉴스"
+    },
+    {
+      "type": "closing",
+      "summary": "오늘 19시, 농구·배구 4경기",
+      "points": [
+        "부산·수원·평택·인천에서 열린다.",
+        "입장·예매는 각 구단 안내를 확인하자."
+      ],
+      "cta": "직관 간다면 어느 경기?\n댓글로 알려 주세요",
+      "source": ""
+    }
+  ],
+  "alt_text": "농구 코트 사진 위에 노란 글씨 '오늘 직관', 흰 글씨 '크리스마스이브, 오늘 밤 갈 경기장은?' 제목",
+  "caption": "🏟 크리스마스이브 저녁, 어느 경기장에 갈까?\n\n24일 저녁 7시에 프로농구와 프로배구가 열린다.\n\n📅 프로농구 KCC-DB: 부산 사직체육관\n📅 프로농구 kt-정관장: 수원 kt 소닉붐 아레나\n📅 프로배구 KB손해보험-삼성화재: 평택 이충문화체육관\n📅 프로배구 흥국생명-SOOP: 인천 삼산월드체육관\n✅ 낮에는 탁구 종합선수권(제천), 배드민턴 국가대표 선발전(밀양), 스피드스케이팅 선수권(태릉)도 열린다\n⚠️ 입장과 예매는 각 구단 안내를 확인하자\n\n오늘 직관을 간다면 어느 경기인가요? 댓글로 알려 주세요 👇\n\n출처: 연합뉴스\n표지 사진: Olya Brunelli / Unsplash (자료 사진)\n\n#프로농구 #프로배구 #오늘의경기 #직관 #크리스마스이브"
+}
