@@ -1,0 +1,103 @@
+{
+  "date": "2026.12.25",
+  "weekday": "FRI",
+  "style": "bold",
+  "sport_key": "default",
+  "post_type": "normal",
+  "follow_up": false,
+  "content_kind": "info",
+  "sport_en": "SPORTS INFO",
+  "tag": "체육 예산",
+  "topic_kind": "생활정보(제도·예산) · 주제 유형 4",
+  "cover_formula": "C1 숫자 훅(질문형)",
+  "growth_rules": "규칙2 한 덩어리 표·3 이모지 캡션·5 생활 연결",
+  "publish_at": "12/25 21:00",
+  "image": {
+    "tool": "Unsplash 실사(재사용)",
+    "unsplash_id": "1O33RAdh5h4",
+    "author": "Selma DA SILVA",
+    "license": "Unsplash License"
+  },
+  "photo": {
+    "src": "C:/Users/kmins/Desktop/AI workfile/스포츠데스크/cardnews_photos/2026-12-25/e.jpg",
+    "mode": "full",
+    "credit": "사진: Selma DA SILVA / Unsplash (자료 사진)",
+    "focus": "center 50%"
+  },
+  "evidence": [
+    {
+      "fact": "2027 체육 예산 1조 8,304억 확정, 전년비 7.8%, 개보수 2,558억, 충청 U대회 지원, 증가율 4대 부문 최저(세계일보)",
+      "sources": [
+        "문체부(서플 전재 제목)",
+        "세계일보",
+        "아시아경제 영문판"
+      ]
+    }
+  ],
+  "slides": [
+    {
+      "type": "cover",
+      "keyword": "체육 예산",
+      "kw_size": 104,
+      "hook": "내년 나라 체육 예산,\n1조 원 넘길까?",
+      "sub": "[2027년] 확정된 금액은?\n[어디에] 늘렸을까?",
+      "badge_v": "?",
+      "badge_l": "얼마로\n확정?"
+    },
+    {
+      "type": "dday",
+      "label": "한 덩어리",
+      "heading": "2027 체육\n예산",
+      "rows": [
+        {
+          "name": "총 체육 예산",
+          "region": "1조 8,304억 원",
+          "status": "확정",
+          "d": "확정"
+        },
+        {
+          "name": "전년 대비",
+          "region": "7.8% 증가",
+          "status": "",
+          "d": "증가"
+        },
+        {
+          "name": "공공체육시설 개보수",
+          "region": "2,558억 원",
+          "status": "편성안 기준",
+          "d": "시설"
+        },
+        {
+          "name": "그 밖에",
+          "region": "충청 U대회 개최 지원",
+          "status": "",
+          "d": "지원"
+        }
+      ],
+      "source": "문체부, 세계일보, 서플"
+    },
+    {
+      "type": "text",
+      "label": "읽는 법",
+      "heading": "알아둘 점",
+      "bullets": [
+        "문체부는 노후 체육시설 개보수를 대폭 늘리고 충청 U대회 개최를 지원한다고 밝혔다.",
+        "세계일보는 체육 예산 증가율이 문체부 4대 부문 가운데 가장 낮다고 지적했다.",
+        "생활체육 리그 예산이 늘었다는 보도도 있으나 세부 금액은 공식 자료로 확인하자."
+      ],
+      "source": "문체부, 세계일보"
+    },
+    {
+      "type": "closing",
+      "summary": "2027 체육 예산 1조 8,304억 원",
+      "points": [
+        "전년보다 7.8% 늘어난 규모다.",
+        "세부 항목은 문체부 자료로 확인하자."
+      ],
+      "cta": "내년 체육 예산, 어디에\n쓰였으면 하나요? 댓글로 알려 주세요",
+      "source": ""
+    }
+  ],
+  "alt_text": "육상 트랙 사진 위에 노란 글씨 '체육 예산', 흰 글씨 '내년 나라 체육 예산, 1조 원 넘길까?' 제목",
+  "caption": "💰 내년 나라 체육 예산, 얼마로 확정됐을까?\n\n문화체육관광부가 2027년 체육 예산을 1조 8,304억 원으로 확정했다.\n\n📊 전년 대비 7.8% 증가\n📊 공공체육시설 개보수 2,558억 원(편성안 기준)\n✅ 노후 체육시설 개보수 확대, 충청 U대회 개최 지원\n⚠️ 세계일보는 체육 예산 증가율이 문체부 4대 부문 가운데 가장 낮다고 짚었다\n\n체육 예산, 어디에 쓰였으면 하나요? 댓글로 알려 주세요 👇\n\n출처: 문화체육관광부, 세계일보\n표지 사진: Selma DA SILVA / Unsplash (자료 사진)\n\n#체육예산 #문체부 #생활체육 #체육시설 #2027예산"
+}

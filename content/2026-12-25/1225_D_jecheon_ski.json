@@ -1,0 +1,95 @@
+{
+  "date": "2026.12.25",
+  "weekday": "FRI",
+  "style": "bold",
+  "sport_key": "default",
+  "post_type": "normal",
+  "follow_up": false,
+  "content_kind": "info",
+  "sport_en": "SPORTS INFO",
+  "tag": "제천 스키캠프",
+  "topic_kind": "생활정보(참가 신청) · 주제 유형 5",
+  "cover_formula": "C4 질문형",
+  "growth_rules": "규칙2 한 덩어리 표·3 이모지 캡션·5 생활 연결",
+  "publish_at": "12/25 19:30",
+  "image": {
+    "tool": "Unsplash 실사(재사용)",
+    "unsplash_id": "nlAK4AWupEY",
+    "author": "Andrei Stefan",
+    "license": "Unsplash License"
+  },
+  "photo": {
+    "src": "C:/Users/kmins/Desktop/AI workfile/스포츠데스크/cardnews_photos/2026-12-25/d.jpg",
+    "mode": "full",
+    "credit": "사진: Andrei Stefan / Unsplash (자료 사진)",
+    "focus": "center 35%"
+  },
+  "evidence": [
+    {
+      "fact": "접수 12/30 10시 선착순 80명, 캠프 1/27~29 하이원, 대상 제천 관내 초4~중3",
+      "sources": [
+        "제천시체육회 안내를 정리한 기사 1곳(원문 미확인)"
+      ]
+    }
+  ],
+  "slides": [
+    {
+      "type": "cover",
+      "keyword": "스키캠프",
+      "kw_size": 104,
+      "hook": "겨울방학 스키캠프,\n80명만 뽑는다고?",
+      "sub": "[제천 학생] 대상\n[접수]는 언제부터?",
+      "badge_v": "?",
+      "badge_l": "접수는\n언제?"
+    },
+    {
+      "type": "dday",
+      "label": "일정",
+      "heading": "접수부터\n캠프까지",
+      "rows": [
+        {
+          "name": "접수 시작",
+          "region": "12월 30일 10시",
+          "status": "제천시체육회 누리집",
+          "d": "D-5"
+        },
+        {
+          "name": "방식",
+          "region": "선착순",
+          "status": "80명 모집",
+          "d": ""
+        },
+        {
+          "name": "캠프",
+          "region": "1월 27~29일",
+          "status": "2박 3일, 정선 하이원리조트",
+          "d": "1/27"
+        }
+      ],
+      "source": "제천시체육회 안내(정리 기사)"
+    },
+    {
+      "type": "text",
+      "label": "누가 갈 수 있나",
+      "heading": "대상",
+      "bullets": [
+        "2026년 기준 제천시 관내 초등 4학년(2016년생)부터 중 3(2011년생)까지다.",
+        "제천시체육회가 12월 18일 모집을 알렸다.",
+        "세부 조건과 참가비는 제천시체육회 공지에서 확인하자."
+      ],
+      "source": "제천시체육회 안내(정리 기사)"
+    },
+    {
+      "type": "closing",
+      "summary": "12월 30일 10시 접수, 선착순 80명",
+      "points": [
+        "대상은 제천시 관내 초4~중3 학생이다.",
+        "접수 주소는 체육회 공식 공지로 확인하자."
+      ],
+      "cta": "겨울방학에 도전할 운동은?\n댓글로 알려 주세요",
+      "source": ""
+    }
+  ],
+  "alt_text": "스키장 사진 위에 노란 글씨 '스키캠프', 흰 글씨 '겨울방학 스키캠프, 80명만 뽑는다고?' 제목",
+  "caption": "🎿 겨울방학 스키캠프, 80명만 뽑는다고? 접수는 언제부터일까?\n\n제천시체육회가 2027년 스키캠프 참가자 80명을 모집한다.\n\n📅 접수: 12월 30일 오전 10시, 선착순\n📅 캠프: 1월 27~29일, 2박 3일\n✅ 장소: 강원 정선 하이원리조트 스키장\n✅ 대상: 제천시 관내 초등 4학년~중 3 학생\n⚠️ 참가비·접수 주소는 제천시체육회 공지에서 확인하자\n\n겨울방학에 아이가 도전했으면 하는 운동은 무엇인가요? 댓글로 알려 주세요 👇\n\n출처: 제천시체육회 안내(정리 기사)\n표지 사진: Andrei Stefan / Unsplash (자료 사진)\n\n#제천 #스키캠프 #제천시체육회 #겨울방학 #생활체육"
+}

@@ -1,0 +1,109 @@
+{
+  "date": "2026.12.25",
+  "weekday": "FRI",
+  "style": "bold",
+  "sport_key": "default",
+  "post_type": "normal",
+  "follow_up": false,
+  "content_kind": "info",
+  "sport_en": "SPORTS INFO",
+  "tag": "NBA 크리스마스",
+  "topic_kind": "생활정보(빅 이벤트 시청 일정) · 주제 유형 5",
+  "cover_formula": "C8 질문형",
+  "growth_rules": "규칙2 한 덩어리 표·3 이모지 캡션·5 생활 연결",
+  "publish_at": "12/25 15:00",
+  "image": {
+    "tool": "Unsplash 실사(재사용)",
+    "unsplash_id": "pQ7zEPDgzYM",
+    "author": "Olya Brunelli",
+    "license": "Unsplash License"
+  },
+  "photo": {
+    "src": "C:/Users/kmins/Desktop/AI workfile/스포츠데스크/cardnews_photos/2026-12-25/a.jpg",
+    "mode": "full",
+    "credit": "사진: Olya Brunelli / Unsplash (자료 사진)",
+    "focus": "center 40%"
+  },
+  "evidence": [
+    {
+      "fact": "NBA 크리스마스 5경기 대진·미국 동부시간, 결승 재대결, 르브론 21번째 크리스마스 경기, 19시즌 연속 5경기",
+      "sources": [
+        "NBC 지역 방송 일정 기사",
+        "Fox Sports"
+      ]
+    }
+  ],
+  "slides": [
+    {
+      "type": "cover",
+      "keyword": "NBA 성탄절",
+      "kw_size": 96,
+      "hook": "크리스마스 NBA,\n한국시간 몇 시에 볼까?",
+      "sub": "[5경기]가 하루에 열린다\n[결승 재대결]도 있다",
+      "badge_v": "?",
+      "badge_l": "새벽에\n뭘 볼까?"
+    },
+    {
+      "type": "dday",
+      "label": "한국시간 26일",
+      "heading": "5경기 시간표",
+      "rows": [
+        {
+          "name": "뉴욕",
+          "region": "스퍼스 - 닉스",
+          "status": "결승 재대결",
+          "d": "02:00"
+        },
+        {
+          "name": "보스턴",
+          "region": "히트 - 셀틱스",
+          "status": "",
+          "d": "04:30"
+        },
+        {
+          "name": "LA",
+          "region": "76ers - 레이커스",
+          "status": "",
+          "d": "07:00"
+        },
+        {
+          "name": "미네소타",
+          "region": "썬더 - 팀버울브스",
+          "status": "",
+          "d": "10:00"
+        },
+        {
+          "name": "골든스테이트",
+          "region": "너기츠 - 워리어스",
+          "status": "",
+          "d": "12:30"
+        }
+      ],
+      "source": "NBC·Fox Sports"
+    },
+    {
+      "type": "text",
+      "label": "볼거리",
+      "heading": "눈여겨볼\n세 가지",
+      "bullets": [
+        "스퍼스와 닉스는 2026년 NBA 결승의 재대결이다.",
+        "웸반야마의 스퍼스가 브런슨의 닉스를 상대하는 경기로 소개됐다.",
+        "르브론 제임스는 크리스마스 경기 21번째 출전이다.",
+        "NBA는 19시즌 연속 크리스마스에 5경기를 연다."
+      ],
+      "source": "NBC·Fox Sports"
+    },
+    {
+      "type": "closing",
+      "summary": "26일 02시~12시 30분, 5경기",
+      "points": [
+        "미국 동부시간 발표를 한국시간으로 바꿨다(+14시간).",
+        "방송사와 시각은 바뀔 수 있으니 중계 편성을 확인하자."
+      ],
+      "cta": "어느 경기를 볼 건가요?\n댓글로 알려 주세요",
+      "source": ""
+    }
+  ],
+  "alt_text": "농구 코트 사진 위에 노란 글씨 'NBA 성탄절', 흰 글씨 '크리스마스 NBA, 한국시간 몇 시에 볼까?' 제목",
+  "caption": "🏀 크리스마스 NBA 5경기, 한국시간 몇 시에 볼까?\n\n미국 크리스마스에 NBA가 5경기를 연다. 첫 경기는 2026년 결승의 재대결인 스퍼스-닉스다.\n\n📅 02:00 스퍼스 - 닉스(뉴욕)\n📅 04:30 히트 - 셀틱스(보스턴)\n📅 07:00 76ers - 레이커스(LA)\n📅 10:00 썬더 - 팀버울브스(미네소타)\n📅 12:30 너기츠 - 워리어스(골든스테이트)\n⚠️ 모두 26일 한국시간이고, 미국 동부시간 발표를 +14시간으로 바꿨다\n\n어느 경기를 볼 계획인가요? 댓글로 알려 주세요 👇\n\n출처: NBC, Fox Sports\n표지 사진: Olya Brunelli / Unsplash (자료 사진)\n\n#NBA #크리스마스NBA #스퍼스 #닉스 #농구"
+}
